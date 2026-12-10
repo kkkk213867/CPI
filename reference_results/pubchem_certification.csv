@@ -1,0 +1,7 @@
+threshold,method,n_evaluated_targets,n_independent_provenance_components,component_macro_acceptance,component_macro_decision_risk,risk_budget,betting_log_evalue,familywise_log_threshold,family_size,familywise_delta,familywise_certified
+6.0,certified_partial_id_hull,6,1,0.389664,0.024869,0.1,0.016149,4.787492,6,0.05,False
+6.0,isotonic_residual_conformal,6,1,0.40494,0.027361,0.1,0.016225,4.787492,6,0.05,False
+6.0,sharp_monotone_partial_id,6,1,0.893584,0.173841,0.1,-0.037384,4.787492,6,0.05,False
+7.0,certified_partial_id_hull,6,1,0.771132,0.005172,0.1,0.03986,4.787492,6,0.05,False
+7.0,isotonic_residual_conformal,6,1,0.77388,0.005154,0.1,0.040007,4.787492,6,0.05,False
+7.0,sharp_monotone_partial_id,6,1,0.932191,0.024306,0.1,0.03849,4.787492,6,0.05,False

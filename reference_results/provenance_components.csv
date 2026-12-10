@@ -1,0 +1,14 @@
+dataset,policy_split,relation_set,n_targets,n_unique_provenance_tokens,n_shared_provenance_tokens,n_affected_targets,n_connected_components,largest_component_targets,singleton_components
+BindingDB_strict,external_test,query,9,862,16,2,8,2,7
+BindingDB_strict,external_test,query+assay,9,873,17,9,1,9,0
+BindingDB_strict,external_test,query+assay+publication,9,881,18,9,1,9,0
+ChEMBL37,development,query,94,13912,1311,19,82,5,75
+ChEMBL37,development,query+assay,94,14379,1311,19,82,5,75
+ChEMBL37,development,query+assay+publication,94,14727,1355,19,82,5,75
+ChEMBL37,heldout_test,query,151,23361,2002,44,124,6,107
+ChEMBL37,heldout_test,query+assay,151,24073,2002,44,124,6,107
+ChEMBL37,heldout_test,query+assay+publication,151,24586,2059,44,124,6,107
+PubChem,frozen_confirmatory,query_CID,7,1029,116,6,2,6,1
+PubChem,frozen_confirmatory,query_CID+assay_AID,7,1043,116,6,2,6,1
+PubChem,frozen_confirmatory,query_CID+assay_AID+PubMed_xref,7,1059,117,6,2,6,1
+PubChem,frozen_confirmatory,query_CID+assay_AID+PubMed_xref+provider_sensitivity,7,1061,119,7,1,7,0

@@ -1,0 +1,144 @@
+{
+  "pubchem_concise_exports": [
+    {
+      "aid": 995,
+      "source_sha256": "4e2d29cd0c138967481e865f02aba5d17f36a6ca700c2c53a4d86f9dc0a7f39d",
+      "retained_rows": 70,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 1724,
+      "source_sha256": "6556050bf1118b926ee39f5b270d9356dfb3c6b49d428900f44cf8ca71d619ce",
+      "retained_rows": 68,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 1671200,
+      "source_sha256": "342818b29ad4f1714c6b77d934d883bc341167fe9c064b35e8ae34465240b206",
+      "retained_rows": 126180,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 588834,
+      "source_sha256": "6d809845f36127f0b444f58e859373b79c0ad939f63a8d980a94d4c87320668b",
+      "retained_rows": 53505,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 624170,
+      "source_sha256": "36aed5d4280f5aa928e18c0991e22b2cac6db29aeb9ef13e647990455bfcae2b",
+      "retained_rows": 2307,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 624146,
+      "source_sha256": "e5ae059f53ae34f706509cae9a766e7b7e99e0e2fc0188ef060f3425a825c180",
+      "retained_rows": 1740,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 1868,
+      "source_sha256": "f8dca48038e7b7d8dcff0d05386402998fe0e2ddda491557078ce83f8fe16aea",
+      "retained_rows": 515,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 493189,
+      "source_sha256": "61931629fb4ed1451fb676fdab38a3036342325c5fefbda1869dbf7be615357a",
+      "retained_rows": 570,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 720691,
+      "source_sha256": "14662e540633af225778f0dba6e05f5d897c84acecb6f44beb2bf07556077f6c",
+      "retained_rows": 38280,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 588532,
+      "source_sha256": "e7a144faa54fce2a1d05c9c1bd922a201f330d5c00453fad60a9e4b9e12c88e7",
+      "retained_rows": 28523,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 743069,
+      "source_sha256": "7b91938b49e063674508d86a3f0c723048679236b2e8b8d59d3cab57e04122ef",
+      "retained_rows": 3480,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 588513,
+      "source_sha256": "6647bbd79c848641a234a74de0a203dff2a348ad55b865e90b015384903d60f1",
+      "retained_rows": 2593,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 1671190,
+      "source_sha256": "166a8dd6cbac49a70cbd00af3c7d5588347c582cec41ad5fada2cabd3da38bc9",
+      "retained_rows": 2192,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    },
+    {
+      "aid": 1671189,
+      "source_sha256": "9219541c08e2a2dd3a8672caa59080da548eb3a1b4789eee9d98915deee7486c",
+      "retained_rows": 2074,
+      "columns": [
+        "CID",
+        "Activity Value [uM]",
+        "Activity Name"
+      ]
+    }
+  ]
+}

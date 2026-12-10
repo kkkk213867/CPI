@@ -1,0 +1,7 @@
+threshold,method,n_target_seed,n_targets,decision_acceptance_mean,decision_acceptance_std,decision_risk_mean,decision_risk_std,true_hit_yield_mean,reassay_rate_mean
+6.0,certified_partial_id_hull,25,6,0.458707,0.415238,0.025669,0.028897,0.006056,0.541293
+6.0,isotonic_residual_conformal,25,6,0.47704,0.43382,0.08705,0.245049,0.006056,0.52296
+6.0,sharp_monotone_partial_id,25,6,0.9203,0.097847,0.196594,0.270605,0.06629,0.0797
+7.0,certified_partial_id_hull,25,6,0.773358,0.399164,0.006066,0.008942,0.0,0.226642
+7.0,isotonic_residual_conformal,25,6,0.776655,0.400902,0.006035,0.008875,0.0,0.223345
+7.0,sharp_monotone_partial_id,25,6,0.934629,0.198376,0.030124,0.060018,0.0,0.065371

@@ -1,0 +1,4 @@
+dataset,policy_split,n_targets,n_queries,n_shared_queries,shared_query_fraction,n_affected_targets,n_query_connected_components,largest_component_targets,singleton_components
+BindingDB_strict,external_test,9,862,16,0.018561,2,8,2,7
+ChEMBL37,development,94,13912,1311,0.094235,19,82,5,75
+ChEMBL37,heldout_test,151,23361,2002,0.085698,44,124,6,107

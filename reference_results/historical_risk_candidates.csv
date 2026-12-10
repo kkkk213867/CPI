@@ -1,0 +1,17 @@
+threshold,risk_level,method,scale_multiplier,n_targets,n_query_connected_components,component_macro_acceptance,component_macro_decision_risk,betting_log_evalue,betting_log_threshold,betting_certified,family_size,familywise_delta
+6.0,0.05,adaptive_hpi,1.0,94,82,0.71201,0.001432,1.80159,5.991465,False,20,0.05
+6.0,0.05,adaptive_residual,1.0,94,82,0.909764,0.002775,2.320106,5.991465,False,20,0.05
+6.0,0.05,hard_partial_id,1.0,94,82,0.721556,0.002304,1.79055,5.991465,False,20,0.05
+6.0,0.05,huber_conformal,1.0,94,82,0.874425,0.002898,2.206172,5.991465,False,20,0.05
+6.0,0.1,adaptive_hpi,0.5,94,82,0.733715,0.003766,4.351349,5.991465,False,20,0.05
+6.0,0.1,adaptive_residual,1.0,94,82,0.909764,0.002775,5.671978,5.991465,False,20,0.05
+6.0,0.1,hard_partial_id,1.0,94,82,0.721556,0.002304,4.345302,5.991465,False,20,0.05
+6.0,0.1,huber_conformal,0.5,94,82,0.934151,0.008105,5.470508,5.991465,False,20,0.05
+7.0,0.05,adaptive_hpi,0.75,94,82,0.693448,0.003963,1.643042,5.991465,False,20,0.05
+7.0,0.05,adaptive_residual,1.5,94,82,0.778044,0.005584,1.797109,5.991465,False,20,0.05
+7.0,0.05,hard_partial_id,1.25,94,82,0.68689,0.004864,1.586541,5.991465,False,20,0.05
+7.0,0.05,huber_conformal,1.0,94,82,0.803331,0.006585,1.815255,5.991465,False,20,0.05
+7.0,0.1,adaptive_hpi,0.75,94,82,0.693448,0.003963,4.068069,5.991465,False,20,0.05
+7.0,0.1,adaptive_residual,1.25,94,82,0.80518,0.007098,4.658306,5.991465,False,20,0.05
+7.0,0.1,hard_partial_id,0.5,94,82,0.723457,0.008991,4.008729,5.991465,False,20,0.05
+7.0,0.1,huber_conformal,0.75,94,82,0.837854,0.009026,4.762618,5.991465,False,20,0.05

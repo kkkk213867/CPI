@@ -1,0 +1,4 @@
+method,n_target_seed,n_targets,interval_retention_mean,interval_retention_std,coverage90_mean,coverage90_std,median_width_mean,median_width_std,mae_mean,mae_std
+certified_partial_id_hull,25,6,0.99187,0.021559,0.917889,0.067701,2.380419,1.346738,0.554831,0.353696
+isotonic_residual_conformal,25,6,1.0,0.0,0.907376,0.07023,2.318053,1.368895,0.544723,0.354636
+sharp_monotone_partial_id,25,6,0.99187,0.021559,0.270914,0.225973,0.559516,0.518234,0.744836,0.49627

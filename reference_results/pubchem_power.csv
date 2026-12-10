@@ -1,0 +1,17 @@
+assumed_independent_components,target_independence_sensitivity_power,empirical_provenance_component_bootstrap_power,provenance_component_power_estimable,zero_error_best_case_certified,zero_error_best_case_log_evalue,familywise_log_threshold,bootstrap_reps,observed_target_count,observed_provenance_component_count,observed_acceptance
+6,0.0,,False,False,0.130872,4.787492,10000,6,1,0.389664
+10,0.0,,False,False,0.221102,4.787492,10000,6,1,0.389664
+20,0.0,,False,False,0.456992,4.787492,10000,6,1,0.389664
+30,0.0,,False,False,0.707258,4.787492,10000,6,1,0.389664
+50,0.0,,False,False,1.248229,4.787492,10000,6,1,0.389664
+75,0.0,,False,False,1.991064,4.787492,10000,6,1,0.389664
+100,0.0,,False,False,2.793615,4.787492,10000,6,1,0.389664
+150,0.0,,False,False,4.524002,4.787492,10000,6,1,0.389664
+200,0.1889,,False,True,6.359721,4.787492,10000,6,1,0.389664
+225,0.8715,,False,True,7.302761,4.787492,10000,6,1,0.389664
+250,0.9978,,False,True,8.258028,4.787492,10000,6,1,0.389664
+275,1.0,,False,True,9.223236,4.787492,10000,6,1,0.389664
+300,1.0,,False,True,10.196671,4.787492,10000,6,1,0.389664
+500,1.0,,False,True,18.168293,4.787492,10000,6,1,0.389664
+750,1.0,,False,True,28.364879,4.787492,10000,6,1,0.389664
+1000,1.0,,False,True,38.678906,4.787492,10000,6,1,0.389664

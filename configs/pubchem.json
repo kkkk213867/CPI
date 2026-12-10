@@ -1,0 +1,117 @@
+{
+  "status": "FROZEN_BEFORE_LABEL_ACCESS",
+  "labels_opened_at_freeze": false,
+  "source": "PubChem PUG REST concise BioAssay endpoint",
+  "endpoint_template": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/{aid}/concise/CSV",
+  "activity_names": [
+    "AC50",
+    "IC50"
+  ],
+  "unit": "uM",
+  "pactivity_transform": "6 - log10(activity_value_uM)",
+  "split": {
+    "unit": "CID",
+    "fractions": {
+      "anchor_train": 0.6,
+      "calibration": 0.2,
+      "confirmatory_test": 0.2
+    },
+    "assignment": "sha256(seed|target_chembl_id|CID) mapped to [0,1)",
+    "seeds": [
+      2027,
+      2039,
+      2053,
+      2063,
+      2081
+    ]
+  },
+  "methods": [
+    "isotonic_residual_conformal",
+    "sharp_monotone_partial_id",
+    "certified_partial_id_hull"
+  ],
+  "conformal_alpha": 0.1,
+  "decision_thresholds": [
+    6.0,
+    7.0
+  ],
+  "decision_risk_levels": [
+    0.05,
+    0.1
+  ],
+  "primary_metrics": [
+    "coverage90",
+    "median_width",
+    "mae",
+    "decision_acceptance",
+    "decision_risk",
+    "true_hit_yield",
+    "reassay_rate"
+  ],
+  "claim_boundary": "Retrospective recorded-outcome evaluation. Component-level risk certification requires the stated sampling assumptions and sufficient independent components.",
+  "cohort": [
+    {
+      "target_chembl_id": "CHEMBL4040",
+      "uniprot_accession": "P28482",
+      "target_name": "ERK2",
+      "source_aid": 995,
+      "reference_aid": 1724,
+      "support_overlap_cids": 67,
+      "selection_reason": "same ERK inhibition endpoint; qHTS source to concentration-response confirmation"
+    },
+    {
+      "target_chembl_id": "CHEMBL240",
+      "uniprot_accession": "Q12809",
+      "target_name": "hERG",
+      "source_aid": 1671200,
+      "reference_aid": 588834,
+      "support_overlap_cids": 2991,
+      "selection_reason": "same hERG antagonist/inhibitor endpoint from distinct PubChem submitters"
+    },
+    {
+      "target_chembl_id": "CHEMBL2146302",
+      "uniprot_accession": "O94925",
+      "target_name": "GLS",
+      "source_aid": 624170,
+      "reference_aid": 624146,
+      "support_overlap_cids": 574,
+      "selection_reason": "same GLS inhibition endpoint; qHTS source to LOPAC validation"
+    },
+    {
+      "target_chembl_id": "CHEMBL1293257",
+      "uniprot_accession": "P51570",
+      "target_name": "GALK1",
+      "source_aid": 1868,
+      "reference_aid": 493189,
+      "support_overlap_cids": 285,
+      "selection_reason": "same human galactokinase inhibition endpoint; qHTS source to validation"
+    },
+    {
+      "target_chembl_id": "CHEMBL2034",
+      "uniprot_accession": "P04150",
+      "target_name": "GR",
+      "source_aid": 720691,
+      "reference_aid": 588532,
+      "support_overlap_cids": 2089,
+      "selection_reason": "same glucocorticoid receptor agonist endpoint from distinct submitters"
+    },
+    {
+      "target_chembl_id": "CHEMBL206",
+      "uniprot_accession": "P03372",
+      "target_name": "ER-alpha",
+      "source_aid": 743069,
+      "reference_aid": 588513,
+      "support_overlap_cids": 2089,
+      "selection_reason": "same estrogen receptor alpha antagonist endpoint from distinct submitters"
+    },
+    {
+      "target_chembl_id": "CHEMBL3687",
+      "uniprot_accession": "P18054",
+      "target_name": "ALOX12",
+      "source_aid": 1671190,
+      "reference_aid": 1671189,
+      "support_overlap_cids": 1030,
+      "selection_reason": "same ALOX12 inhibition endpoint; primary qHTS to confirmatory qHTS"
+    }
+  ]
+}

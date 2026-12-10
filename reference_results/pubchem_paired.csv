@@ -1,0 +1,13 @@
+task,threshold,metric,positive_means_certified_pi_better,paired_target_delta,ci95_low,ci95_high,n_targets
+interval,,interval_retention,True,-0.020109,-0.052648,-0.001587,6
+interval,,coverage90,True,0.008761,0.001588,0.018749,6
+interval,,median_width,True,-0.051971,-0.145391,-0.002414,6
+interval,,mae,True,-0.00279,-0.024741,0.019179,6
+decision,6.0,decision_acceptance,True,-0.015277,-0.040317,-0.001347,6
+decision,6.0,decision_risk,True,0.04934,-9.9e-05,0.148119,4
+decision,6.0,error_mass,True,0.001389,0.0,0.004167,6
+decision,6.0,true_hit_yield,True,0.0,0.0,0.0,6
+decision,7.0,decision_acceptance,True,-0.002748,-0.006655,0.0,6
+decision,7.0,decision_risk,True,-2.4e-05,-7.3e-05,0.0,5
+decision,7.0,error_mass,True,-0.0,-0.0,0.0,6
+decision,7.0,true_hit_yield,True,0.0,0.0,0.0,6
